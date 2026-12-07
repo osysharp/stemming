@@ -8,7 +8,7 @@ sides of a search.
 
 ```osy
 app Help {
-  use Osysharp.Stemming@0;
+  use Osysharp.Stemming@1;
   model "model/**/*.osy";
 }
 ```
